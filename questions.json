@@ -1,0 +1,52 @@
+{
+  "heading": "G8_Pronouns Writing",
+  "topics": [
+    {
+      "heading": "Pronouns-(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Create a sentence with the word “Perspicacious”",
+          "text_area": "",
+          "answer": ["The detective’s perspicacious mind saw through the alibi instantly, catching the subtle contradiction others had missed."]
+        },
+        {
+          "questionNo": 2,
+          "question": "Create a sentence with the word “Russet”",
+          "text_area": "",
+          "answer": ["The hills blushed in russet tones as autumn swept through the valley, painting the landscape in earthy warmth."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Create a sentence with the word “Jutting”",
+          "text_area": "",
+          "answer": ["A jutting cliff loomed over the sea, defiant and weathered, as if daring the waves to challenge its permanence."]
+        },
+        {
+          "questionNo": 4,
+          "question": "Create a sentence with the word “Ephemeral”",
+          "text_area": "",
+          "answer": ["The cherry blossoms were ephemeral, blooming in delicate splendour only to vanish with the next breeze."]
+        },
+        {
+          "questionNo": 5,
+          "question": "Create a sentence with the word “Tempestuous”",
+          "text_area": "",
+          "answer": ["Their tempestuous relationship swung between passion and fury, like a storm that refused to settle."]
+        },
+        {
+          "questionNo": 6,
+          "question": "Create a sentence with the word “Vestige”",
+          "text_area": "",
+          "answer": ["Only a faint vestige of the ancient mural remained, its colours faded but its story still whispering through the stone."]
+        },
+        {
+          "questionNo": 7,
+          "question": "What was the last time you played a team sport? Do you like it better than a solo sport? Why?<br>Describe your experience.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
